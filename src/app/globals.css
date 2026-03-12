@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Chinese text uses system CJK fonts */
+[lang="zh"],
+.chinese-text {
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+}
+
+/* Smooth transitions for word replacement */
+.word-transition {
+  transition: all 0.3s ease;
+}
